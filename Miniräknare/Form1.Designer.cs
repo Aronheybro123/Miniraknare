@@ -451,7 +451,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.White;
+            BackColor = Color.Silver;
             ClientSize = new Size(728, 544);
             Controls.Add(button28);
             Controls.Add(button27);
