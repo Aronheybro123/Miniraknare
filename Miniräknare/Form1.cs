@@ -4,7 +4,7 @@ namespace Miniräknare
 {
     public partial class Form1 : Form
     {
-
+        double memory;
         double forsta_talet = 0;
         string raknesatt = "";
         public Form1()
@@ -133,29 +133,162 @@ namespace Miniräknare
 
         private void button16_Click(object sender, EventArgs e)
         {
-            textBox1.Text = textBox1.Text + ",";
+            textBox1.Text += ",";
         }
 
         private void button10_Click_2(object sender, EventArgs e)
         {
-            forsta_talet = 0;
             textBox1.Text = "";
 
         }
 
         private void button28_Click(object sender, EventArgs e)
         {
-            textBox1.Text = textBox1.Text + "3,141";
+            textBox1.Text = textBox1.Text + "3,14";
         }
 
         private void button27_Click(object sender, EventArgs e)
         {
-
+            forsta_talet = Convert.ToDouble(textBox1.Text);
+            string svaret = Math.Sqrt(forsta_talet).ToString();
+            textBox1.Text = svaret;
         }
 
         private void button24_Click(object sender, EventArgs e)
         {
+            forsta_talet = Convert.ToDouble(textBox1.Text);
+            textBox1.Text = (forsta_talet * forsta_talet).ToString();
+        }
 
+        private void button20_Click(object sender, EventArgs e)
+        {
+            {
+
+                double v = Convert.ToDouble(textBox1.Text);
+
+                double rad = v * Math.PI / 180;
+
+                textBox1.Text = Math.Cos(rad).ToString();
+
+            }
+        }
+
+        private void button22_Click(object sender, EventArgs e)
+        {
+            {
+
+                double v = Convert.ToDouble(textBox1.Text);
+
+                double rad = v * Math.PI / 180; // grader → radianer
+
+                textBox1.Text = Math.Tan(rad).ToString();
+
+            }
+        }
+
+        private void button25_Click(object sender, EventArgs e)
+        {
+            {
+
+                double v = Convert.ToDouble(textBox1.Text);
+
+                double rad = v * Math.PI / 180;
+
+                textBox1.Text = Math.Sin(rad).ToString();
+
+            }
+        }
+
+        private void button23_Click(object sender, EventArgs e)
+        {
+            string bin = textBox1.Text;
+
+            try
+            {
+                int dec = Convert.ToInt32(bin, 2); //binärt och deciamal
+                textBox1.Text = dec.ToString();
+            }
+            catch
+            {
+                textBox1.Text = "haha sämst går ej";
+            }
+
+        }
+        private void button21_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                int dec = Convert.ToInt32(textBox1.Text);
+                string bin = Convert.ToString(dec, 2);
+
+                textBox1.Text = bin;
+            }
+            catch
+            {
+                textBox1.Text = "nej det går ej";
+            }
+        }
+
+        private void button19_Click(object sender, EventArgs e)
+        {
+            memory = Convert.ToDouble(textBox1.Text);
+        }
+
+        private void button18_Click(object sender, EventArgs e)
+        {
+            textBox1.Text = memory.ToString();
+        }
+
+        private void button17_Click(object sender, EventArgs e)
+        {
+            memory = 0;
+        }
+
+        private void button26_Click(object sender, EventArgs e)
+        {
+
+
+            double andratalet = Convert.ToDouble(textBox1.Text);
+
+            if (raknesatt == "+")
+
+            {
+
+                double svar = forsta_talet + (forsta_talet / 100) * andratalet;
+
+                textBox1.Text = svar.ToString();
+
+            }
+
+            if (raknesatt == "-")
+
+            {
+
+                double svar = forsta_talet - (forsta_talet / 100) * andratalet;
+
+                textBox1.Text = svar.ToString();
+
+            }
+
+            if (raknesatt == "*")
+
+            {
+
+                double svar = (forsta_talet * andratalet) / 100;
+
+                textBox1.Text = svar.ToString();
+
+            }
+
+            if (raknesatt == "/")
+
+            {
+
+                double svar = (forsta_talet / andratalet) * 100;
+
+                textBox1.Text = svar.ToString();
+
+            }
         }
     }
 }

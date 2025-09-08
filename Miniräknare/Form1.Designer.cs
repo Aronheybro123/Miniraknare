@@ -62,179 +62,230 @@
             // 
             // button1
             // 
-            button1.Location = new Point(100, 300);
+            button1.BackColor = Color.WhiteSmoke;
+            button1.Font = new Font("Arial Narrow", 10F);
+            button1.ForeColor = Color.Black;
+            button1.Location = new Point(150, 375);
             button1.Name = "button1";
-            button1.Size = new Size(75, 50);
+            button1.Size = new Size(75, 75);
             button1.TabIndex = 0;
             button1.Text = "1";
-            button1.UseVisualStyleBackColor = true;
+            button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
             // button2
             // 
-            button2.Location = new Point(175, 200);
+            button2.BackColor = Color.WhiteSmoke;
+            button2.Font = new Font("Arial Narrow", 10F);
+            button2.ForeColor = Color.Black;
+            button2.Location = new Point(225, 225);
             button2.Name = "button2";
-            button2.Size = new Size(75, 50);
+            button2.Size = new Size(75, 75);
             button2.TabIndex = 1;
             button2.Text = "8";
-            button2.UseVisualStyleBackColor = true;
+            button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
             // button3
             // 
-            button3.Location = new Point(250, 300);
+            button3.BackColor = Color.WhiteSmoke;
+            button3.Font = new Font("Arial Narrow", 10F);
+            button3.ForeColor = Color.Black;
+            button3.Location = new Point(300, 375);
             button3.Name = "button3";
-            button3.Size = new Size(75, 50);
+            button3.Size = new Size(75, 75);
             button3.TabIndex = 2;
             button3.Text = "3";
-            button3.UseVisualStyleBackColor = true;
+            button3.UseVisualStyleBackColor = false;
             button3.Click += button3_Click;
             // 
             // button4
             // 
-            button4.Location = new Point(250, 250);
+            button4.BackColor = Color.WhiteSmoke;
+            button4.Font = new Font("Arial Narrow", 10F);
+            button4.ForeColor = Color.Black;
+            button4.Location = new Point(300, 300);
             button4.Name = "button4";
-            button4.Size = new Size(75, 50);
+            button4.Size = new Size(75, 75);
             button4.TabIndex = 3;
             button4.Text = "6";
-            button4.UseVisualStyleBackColor = true;
+            button4.UseVisualStyleBackColor = false;
             button4.Click += button4_Click;
             // 
             // button5
             // 
-            button5.Location = new Point(175, 300);
+            button5.BackColor = Color.WhiteSmoke;
+            button5.Font = new Font("Arial Narrow", 10F);
+            button5.ForeColor = Color.Black;
+            button5.Location = new Point(225, 375);
             button5.Name = "button5";
-            button5.Size = new Size(75, 50);
+            button5.Size = new Size(75, 75);
             button5.TabIndex = 4;
             button5.Text = "2";
-            button5.UseVisualStyleBackColor = true;
+            button5.UseVisualStyleBackColor = false;
             button5.Click += button5_Click;
             // 
             // button6
             // 
-            button6.Location = new Point(250, 200);
+            button6.BackColor = Color.WhiteSmoke;
+            button6.Font = new Font("Arial Narrow", 10F);
+            button6.ForeColor = Color.Black;
+            button6.Location = new Point(300, 225);
             button6.Name = "button6";
-            button6.Size = new Size(75, 50);
+            button6.Size = new Size(75, 75);
             button6.TabIndex = 5;
             button6.Text = "9";
-            button6.UseVisualStyleBackColor = true;
+            button6.UseVisualStyleBackColor = false;
             button6.Click += button6_Click;
             // 
             // button7
             // 
-            button7.Location = new Point(100, 200);
+            button7.BackColor = Color.WhiteSmoke;
+            button7.Font = new Font("Arial Narrow", 10F);
+            button7.ForeColor = Color.Black;
+            button7.Location = new Point(150, 225);
             button7.Name = "button7";
-            button7.Size = new Size(75, 50);
+            button7.Size = new Size(75, 75);
             button7.TabIndex = 6;
             button7.Text = "7";
-            button7.UseVisualStyleBackColor = true;
+            button7.UseVisualStyleBackColor = false;
             button7.Click += button7_Click;
             // 
             // button8
             // 
-            button8.Location = new Point(100, 250);
+            button8.BackColor = Color.WhiteSmoke;
+            button8.Font = new Font("Arial Narrow", 10F);
+            button8.ForeColor = Color.Black;
+            button8.Location = new Point(150, 300);
             button8.Name = "button8";
-            button8.Size = new Size(75, 50);
+            button8.Size = new Size(75, 75);
             button8.TabIndex = 7;
             button8.Text = "4";
-            button8.UseVisualStyleBackColor = true;
+            button8.UseVisualStyleBackColor = false;
             button8.Click += button8_Click;
             // 
             // button9
             // 
-            button9.Location = new Point(175, 250);
+            button9.BackColor = Color.WhiteSmoke;
+            button9.Font = new Font("Arial Narrow", 10F);
+            button9.ForeColor = Color.Black;
+            button9.Location = new Point(225, 300);
             button9.Name = "button9";
-            button9.Size = new Size(75, 50);
+            button9.Size = new Size(75, 75);
             button9.TabIndex = 8;
             button9.Text = "5";
-            button9.UseVisualStyleBackColor = true;
+            button9.UseVisualStyleBackColor = false;
             button9.Click += button9_Click;
             // 
             // button0
             // 
-            button0.Location = new Point(175, 350);
+            button0.BackColor = Color.WhiteSmoke;
+            button0.Font = new Font("Arial Narrow", 10F);
+            button0.ForeColor = Color.Black;
+            button0.Location = new Point(225, 450);
             button0.Name = "button0";
-            button0.Size = new Size(75, 50);
+            button0.Size = new Size(75, 75);
             button0.TabIndex = 9;
             button0.Text = "0";
-            button0.UseVisualStyleBackColor = true;
+            button0.UseVisualStyleBackColor = false;
             button0.Click += button10_Click;
             // 
             // button11
             // 
-            button11.Location = new Point(325, 150);
+            button11.BackColor = Color.WhiteSmoke;
+            button11.Font = new Font("Arial Narrow", 10F);
+            button11.ForeColor = Color.Black;
+            button11.Location = new Point(375, 225);
             button11.Name = "button11";
-            button11.Size = new Size(75, 50);
+            button11.Size = new Size(75, 75);
             button11.TabIndex = 10;
             button11.Text = "+";
-            button11.UseVisualStyleBackColor = true;
+            button11.UseVisualStyleBackColor = false;
             button11.Click += button11_Click;
             // 
             // button12
             // 
-            button12.Location = new Point(325, 200);
+            button12.BackColor = Color.WhiteSmoke;
+            button12.Font = new Font("Arial Narrow", 10F);
+            button12.ForeColor = Color.Black;
+            button12.Location = new Point(375, 300);
             button12.Name = "button12";
-            button12.Size = new Size(75, 50);
+            button12.Size = new Size(75, 75);
             button12.TabIndex = 11;
             button12.Text = "-";
-            button12.UseVisualStyleBackColor = true;
+            button12.UseVisualStyleBackColor = false;
             button12.Click += button12_Click;
             // 
             // button13
             // 
-            button13.Location = new Point(325, 250);
+            button13.BackColor = Color.WhiteSmoke;
+            button13.Font = new Font("Arial Narrow", 10F);
+            button13.ForeColor = Color.Black;
+            button13.Location = new Point(375, 375);
             button13.Name = "button13";
-            button13.Size = new Size(75, 50);
+            button13.Size = new Size(75, 75);
             button13.TabIndex = 12;
             button13.Text = "*";
-            button13.UseVisualStyleBackColor = true;
+            button13.UseVisualStyleBackColor = false;
             button13.Click += button13_Click;
             // 
             // button14
             // 
-            button14.Location = new Point(325, 300);
+            button14.BackColor = Color.WhiteSmoke;
+            button14.Font = new Font("Arial Narrow", 10F);
+            button14.ForeColor = Color.Black;
+            button14.Location = new Point(375, 450);
             button14.Name = "button14";
-            button14.Size = new Size(75, 50);
+            button14.Size = new Size(75, 75);
             button14.TabIndex = 13;
             button14.Text = "/";
-            button14.UseVisualStyleBackColor = true;
+            button14.UseVisualStyleBackColor = false;
             button14.Click += button14_Click;
             // 
             // button15
             // 
-            button15.Location = new Point(250, 350);
+            button15.BackColor = Color.WhiteSmoke;
+            button15.Font = new Font("Arial Narrow", 10F);
+            button15.ForeColor = Color.Black;
+            button15.Location = new Point(525, 375);
             button15.Name = "button15";
-            button15.Size = new Size(75, 50);
+            button15.Size = new Size(75, 150);
             button15.TabIndex = 14;
             button15.Text = "=";
-            button15.UseVisualStyleBackColor = true;
+            button15.UseVisualStyleBackColor = false;
             button15.Click += button15_Click;
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(100, 104);
+            textBox1.BackColor = Color.White;
+            textBox1.ForeColor = Color.Black;
+            textBox1.Location = new Point(150, 100);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(300, 31);
+            textBox1.Size = new Size(450, 31);
             textBox1.TabIndex = 15;
             textBox1.TextChanged += textBox1_TextChanged;
             // 
             // button16
             // 
-            button16.Location = new Point(325, 350);
+            button16.BackColor = Color.WhiteSmoke;
+            button16.Font = new Font("Arial Narrow", 10F);
+            button16.ForeColor = Color.Black;
+            button16.Location = new Point(300, 450);
             button16.Name = "button16";
-            button16.Size = new Size(75, 50);
+            button16.Size = new Size(75, 75);
             button16.TabIndex = 17;
             button16.Text = ",";
-            button16.UseVisualStyleBackColor = true;
+            button16.UseVisualStyleBackColor = false;
             button16.Click += button16_Click;
             // 
             // button10
             // 
-            button10.BackColor = Color.Red;
-            button10.ForeColor = SystemColors.ActiveCaptionText;
-            button10.Location = new Point(100, 350);
+            button10.BackColor = Color.WhiteSmoke;
+            button10.Font = new Font("Arial Narrow", 10F);
+            button10.ForeColor = Color.Black;
+            button10.Location = new Point(150, 450);
             button10.Name = "button10";
-            button10.Size = new Size(75, 50);
+            button10.Size = new Size(75, 75);
             button10.TabIndex = 18;
             button10.Text = "C";
             button10.UseVisualStyleBackColor = false;
@@ -242,120 +293,166 @@
             // 
             // button17
             // 
-            button17.Location = new Point(250, 150);
+            button17.BackColor = Color.WhiteSmoke;
+            button17.Font = new Font("Arial Narrow", 10F);
+            button17.ForeColor = Color.Black;
+            button17.Location = new Point(525, 300);
             button17.Name = "button17";
-            button17.Size = new Size(75, 50);
+            button17.Size = new Size(75, 75);
             button17.TabIndex = 19;
             button17.Text = "MC";
-            button17.UseVisualStyleBackColor = true;
+            button17.UseVisualStyleBackColor = false;
+            button17.Click += button17_Click;
             // 
             // button18
             // 
-            button18.Location = new Point(175, 150);
+            button18.BackColor = Color.WhiteSmoke;
+            button18.Font = new Font("Arial Narrow", 10F);
+            button18.ForeColor = Color.Black;
+            button18.Location = new Point(525, 225);
             button18.Name = "button18";
-            button18.Size = new Size(75, 50);
+            button18.Size = new Size(75, 75);
             button18.TabIndex = 20;
             button18.Text = "MR";
-            button18.UseVisualStyleBackColor = true;
+            button18.UseVisualStyleBackColor = false;
+            button18.Click += button18_Click;
             // 
             // button19
             // 
-            button19.Location = new Point(100, 150);
+            button19.BackColor = Color.WhiteSmoke;
+            button19.Font = new Font("Arial Narrow", 10F);
+            button19.ForeColor = Color.Black;
+            button19.Location = new Point(525, 150);
             button19.Name = "button19";
-            button19.Size = new Size(75, 50);
+            button19.Size = new Size(75, 75);
             button19.TabIndex = 21;
             button19.Text = "M+";
-            button19.UseVisualStyleBackColor = true;
+            button19.UseVisualStyleBackColor = false;
+            button19.Click += button19_Click;
             // 
             // button20
             // 
-            button20.Location = new Point(475, 150);
+            button20.BackColor = Color.WhiteSmoke;
+            button20.Font = new Font("Arial Narrow", 10F);
+            button20.ForeColor = Color.Black;
+            button20.Location = new Point(150, 150);
             button20.Name = "button20";
-            button20.Size = new Size(75, 50);
+            button20.Size = new Size(75, 75);
             button20.TabIndex = 22;
             button20.Text = "COS";
-            button20.UseVisualStyleBackColor = true;
+            button20.UseVisualStyleBackColor = false;
+            button20.Click += button20_Click;
             // 
             // button21
             // 
-            button21.Location = new Point(550, 200);
+            button21.BackColor = Color.WhiteSmoke;
+            button21.Font = new Font("Arial Narrow", 10F);
+            button21.ForeColor = Color.Black;
+            button21.Location = new Point(450, 150);
             button21.Name = "button21";
-            button21.Size = new Size(75, 50);
+            button21.Size = new Size(75, 75);
             button21.TabIndex = 23;
             button21.Text = "BIN";
-            button21.UseVisualStyleBackColor = true;
+            button21.UseVisualStyleBackColor = false;
+            button21.Click += button21_Click;
             // 
             // button22
             // 
-            button22.Location = new Point(550, 150);
+            button22.BackColor = Color.WhiteSmoke;
+            button22.Font = new Font("Arial Narrow", 10F);
+            button22.ForeColor = Color.Black;
+            button22.Location = new Point(225, 150);
             button22.Name = "button22";
-            button22.Size = new Size(75, 50);
+            button22.Size = new Size(75, 75);
             button22.TabIndex = 24;
             button22.Text = "TAN";
-            button22.UseVisualStyleBackColor = true;
+            button22.UseVisualStyleBackColor = false;
+            button22.Click += button22_Click;
             // 
             // button23
             // 
-            button23.Location = new Point(475, 200);
+            button23.BackColor = Color.WhiteSmoke;
+            button23.Font = new Font("Arial Narrow", 10F);
+            button23.ForeColor = Color.Black;
+            button23.Location = new Point(375, 150);
             button23.Name = "button23";
-            button23.Size = new Size(75, 50);
+            button23.Size = new Size(75, 75);
             button23.TabIndex = 25;
             button23.Text = "DEC";
-            button23.UseVisualStyleBackColor = true;
+            button23.UseVisualStyleBackColor = false;
+            button23.Click += button23_Click;
             // 
             // button24
             // 
-            button24.Location = new Point(475, 250);
+            button24.BackColor = Color.WhiteSmoke;
+            button24.Font = new Font("Arial Narrow", 10F);
+            button24.ForeColor = Color.Black;
+            button24.Location = new Point(450, 300);
             button24.Name = "button24";
-            button24.Size = new Size(75, 50);
+            button24.Size = new Size(75, 75);
             button24.TabIndex = 26;
             button24.Text = "x2";
-            button24.UseVisualStyleBackColor = true;
+            button24.UseVisualStyleBackColor = false;
             button24.Click += button24_Click;
             // 
             // button25
             // 
-            button25.Location = new Point(625, 150);
+            button25.BackColor = Color.WhiteSmoke;
+            button25.Font = new Font("Arial Narrow", 10F);
+            button25.ForeColor = Color.Black;
+            button25.Location = new Point(300, 150);
             button25.Name = "button25";
-            button25.Size = new Size(75, 50);
+            button25.Size = new Size(75, 75);
             button25.TabIndex = 27;
             button25.Text = "SIN";
-            button25.UseVisualStyleBackColor = true;
+            button25.UseVisualStyleBackColor = false;
+            button25.Click += button25_Click;
             // 
             // button26
             // 
-            button26.Location = new Point(550, 250);
+            button26.BackColor = Color.WhiteSmoke;
+            button26.Font = new Font("Arial Narrow", 10F);
+            button26.ForeColor = Color.Black;
+            button26.Location = new Point(450, 225);
             button26.Name = "button26";
-            button26.Size = new Size(75, 50);
+            button26.Size = new Size(75, 75);
             button26.TabIndex = 28;
             button26.Text = "%";
-            button26.UseVisualStyleBackColor = true;
+            button26.UseVisualStyleBackColor = false;
+            button26.Click += button26_Click;
             // 
             // button27
             // 
-            button27.Location = new Point(475, 300);
+            button27.BackColor = Color.WhiteSmoke;
+            button27.Font = new Font("Arial Narrow", 10F);
+            button27.ForeColor = Color.Black;
+            button27.Location = new Point(450, 375);
             button27.Name = "button27";
-            button27.Size = new Size(75, 50);
+            button27.Size = new Size(75, 75);
             button27.TabIndex = 29;
             button27.Text = "✓x";
-            button27.UseVisualStyleBackColor = true;
+            button27.UseVisualStyleBackColor = false;
             button27.Click += button27_Click;
             // 
             // button28
             // 
-            button28.Location = new Point(550, 300);
+            button28.BackColor = Color.WhiteSmoke;
+            button28.Font = new Font("Arial Narrow", 10F);
+            button28.ForeColor = Color.Black;
+            button28.Location = new Point(450, 450);
             button28.Name = "button28";
-            button28.Size = new Size(75, 50);
+            button28.Size = new Size(75, 75);
             button28.TabIndex = 30;
             button28.Text = "pi";
-            button28.UseVisualStyleBackColor = true;
+            button28.UseVisualStyleBackColor = false;
             button28.Click += button28_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.White;
+            ClientSize = new Size(728, 544);
             Controls.Add(button28);
             Controls.Add(button27);
             Controls.Add(button26);
@@ -386,7 +483,6 @@
             Controls.Add(button3);
             Controls.Add(button2);
             Controls.Add(button1);
-            Location = new Point(375, 375);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
